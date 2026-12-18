@@ -20,6 +20,7 @@
 # Number Games
 
 - [Sumplete](https://sumplete.com/) – Cross out numbers until all sums are correct.
+- [Fermi Game](https://fermigame.fun/) - Estimate the order of magnitude of a daily real-world quantity on a log-scale dial.
 
 ## Guessing Games
 
@@ -40,6 +41,7 @@
 - [PuzzlePass](https://puzzlepass.io/) – A collection of free daily games, including some classics.
 - [RNGdle](https://www.rngdle.com/) – Test your luck by generating a daily number and seeing how well your draw scores against others.
 - [Hollywood Six Degrees](https://hollywood.six-degrees.app/daily) - Connect two actors through a chain of shared movies in as few steps as possible.
+- [Longshot Game](https://longshotgame.net/) - Answer five daily multiple-choice sports questions, with harder questions worth more points.
 
 ## Contributing
 
