@@ -40,6 +40,7 @@
 - [PuzzlePass](https://puzzlepass.io/) – A collection of free daily games, including some classics.
 - [RNGdle](https://www.rngdle.com/) – Test your luck by generating a daily number and seeing how well your draw scores against others.
 - [Hollywood Six Degrees](https://hollywood.six-degrees.app/daily) - Connect two actors through a chain of shared movies in as few steps as possible.
+- [Bookillion](https://bookillion.io/) - Free daily books and reading rarity quiz: answer 7 timed prompts on books, authors, characters, and adaptations; rarer valid answers score more.
 
 ## Contributing
 
