@@ -26,6 +26,7 @@
 - [Tradle](https://tradle.net/) – Guess the country based on its exports
 - [Redactle](https://redactle.net/) - Guess words to unredact a hidden Wikipedia article.
 - [Hued](https://playhued.com/) – Try to match the color of a given object as best as you can.
+- [CrowdGuess](https://minigamedaily.com/) - Daily 5-prompt consensus guessing game where you pick the most common answer with a 2x confidence bet and optional 2-player async Mind Meld.
 
 ## Chess Games
 
