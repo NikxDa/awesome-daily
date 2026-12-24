@@ -40,7 +40,7 @@
 - [PuzzlePass](https://puzzlepass.io/) – A collection of free daily games, including some classics.
 - [RNGdle](https://www.rngdle.com/) – Test your luck by generating a daily number and seeing how well your draw scores against others.
 - [Hollywood Six Degrees](https://hollywood.six-degrees.app/daily) - Connect two actors through a chain of shared movies in as few steps as possible.
-- - [PlayDailyNow](https://playdailynow.com) - 10 free, ad-free daily browser puzzles including Raricle (rarest-answer trivia), Brand Hue (colour matching), Balance Drop (physics), Elcirar, and a 21-day archive.
+- [PlayDailyNow](https://playdailynow.com) - 10 free, ad-free daily browser puzzles including Raricle (rarest-answer trivia), Brand Hue (colour matching), Balance Drop (physics), Elcirar, and a 21-day archive.
 
 ## Contributing
 
