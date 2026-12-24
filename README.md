@@ -11,6 +11,7 @@
 - [Tiled Words](https://tiledwords.com/) – Arrange and orient partial words of a common theme.
 - [Circuits](https://www.puzzmo.com/play/circuits) – Enter words to complete compound terms and close circuits.
 - [Raddle](https://raddle.quest/) – Fill in the missing related words by using clues.
+- [Chainlet](https://chainlet.online) - Daily 5-question word-chain game where each answer starts with the last letter of the previous one and rarer answers score higher.
 
 ## Deduction Games
 
