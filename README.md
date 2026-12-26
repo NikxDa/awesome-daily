@@ -40,6 +40,7 @@
 - [PuzzlePass](https://puzzlepass.io/) – A collection of free daily games, including some classics.
 - [RNGdle](https://www.rngdle.com/) – Test your luck by generating a daily number and seeing how well your draw scores against others.
 - [Hollywood Six Degrees](https://hollywood.six-degrees.app/daily) - Connect two actors through a chain of shared movies in as few steps as possible.
+- - [3Pick2](https://3pick2.com) - A free, no-login daily dilemma game: pick 2 of 3 tempting options, drop 1, reveal a hidden twist and roast, and send one link for friends to guess your pick.
 
 ## Contributing
 
