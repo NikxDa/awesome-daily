@@ -32,6 +32,10 @@
 - [Blunder Clinic](https://blunder.clinic/) - Don't blunder your chess moves
 - [Chess.com Daily Puzzle](https://www.chess.com/daily) - The classic daily chess puzzle
 
+## Sports Games
+
+- [Bucketle](https://bucketle.com) - A free daily NBA puzzle hub featuring 7 synchronized basketball trivia games every midnight ET.
+
 ## Other Games
 
 - [WhichWay](https://whichway.is/) - Point to the target country on a globe without looking.
