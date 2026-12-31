@@ -11,6 +11,7 @@
 - [Tiled Words](https://tiledwords.com/) – Arrange and orient partial words of a common theme.
 - [Circuits](https://www.puzzmo.com/play/circuits) – Enter words to complete compound terms and close circuits.
 - [Raddle](https://raddle.quest/) – Fill in the missing related words by using clues.
+- [Spelling Bee Answers Today Solver](https://spellingbeeanswerstoday.com/solver/) - Free, no-signup Spelling Bee solver for daily vocabulary practice with hints and answers.
 
 ## Deduction Games
 
